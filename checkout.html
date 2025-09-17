@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ninety-One Apparel | Checkout</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <!-- Preconnects for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://code.jquery.com" crossorigin>
+  <!-- Open Graph / Twitter SEO -->
+  <meta property="og:title" content="Checkout — Ninety-One Apparel">
+  <meta property="og:description" content="Secure checkout. Pay with M‑Pesa or Cash on Delivery (Nairobi).">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/carousel/official.jpg">
+  <meta property="og:url" content="https://example.com/checkout.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Checkout — Ninety-One Apparel">
+  <meta name="twitter:description" content="Secure checkout. Pay with M‑Pesa or Cash on Delivery (Nairobi).">
+  <meta name="description" content="Secure checkout with M‑Pesa or COD (Nairobi). Review your order and place it safely.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary-navy">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Ninety-One Apparel" class="brand-logo">
+      </a>
+      <span class="navbar-text text-white fw-semibold">Checkout</span>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Order Summary -->
+        <div class="col-lg-5">
+          <div class="card shadow-sm">
+            <div class="card-header bg-white fw-semibold">Order Summary</div>
+            <ul class="list-group list-group-flush" id="summary-items">
+              <!-- Items injected by JS -->
+            </ul>
+            <div class="card-body">
+              <div class="d-flex justify-content-between">
+                <span>Subtotal</span><strong id="summary-subtotal">KSh 0</strong>
+              </div>
+              <div class="d-flex justify-content-between small text-muted">
+                <span>Shipping</span><span id="summary-shipping">Calculated at next step</span>
+              </div>
+              <hr>
+              <div class="d-flex justify-content-between fs-5">
+                <span>Total</span><strong id="summary-total">KSh 0</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Checkout Form -->
+        <div class="col-lg-7">
+          <div class="card shadow-sm">
+            <div class="card-header bg-white fw-semibold">Customer Information</div>
+            <div class="card-body">
+              <form id="checkout-form" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input type="text" class="form-control" name="firstName" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input type="text" class="form-control" name="lastName" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" name="email" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" class="form-control" name="phone" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Address</label>
+                    <input type="text" class="form-control" name="address" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">City/Town</label>
+                    <input type="text" class="form-control" name="city" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">County</label>
+                    <input type="text" class="form-control" name="county" required>
+                  </div>
+                </div>
+                <hr class="my-4">
+
+                <div class="fw-semibold mb-2">Payment Method</div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="payment" id="mpesa" value="mpesa" checked>
+                  <label class="form-check-label" for="mpesa">M-Pesa (recommended)</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="payment" id="cod" value="cod">
+                  <label class="form-check-label" for="cod">Cash on Delivery (Nairobi only)</label>
+                </div>
+
+                <button type="submit" class="btn btn-gold mt-4 w-100">Place Order</button>
+                <div class="mt-2 small text-muted">
+                  By placing your order, you agree to our
+                  <a href="terms.html" class="link-light text-decoration-underline">Terms</a> and acknowledge our
+                  <a href="privacy.html" class="link-light text-decoration-underline">Privacy Policy</a>.
+                  See also <a href="shipping.html" class="link-light text-decoration-underline">Shipping</a> and
+                  <a href="returns.html" class="link-light text-decoration-underline">Returns</a>.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer bg-primary-navy text-white pt-5 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="d-flex align-items-center mb-2">
+            <img src="images/logo.png" alt="Ninety-One Apparel" class="brand-logo me-2" style="height:36px;">
+            <span class="fw-semibold">Ninety-One Apparel</span>
+          </div>
+          <p class="text-white-50 small mb-3">Stylish. Affordable. Reliable. Quality menswear for work, weekends, and everything in between.</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-outline-light btn-sm footer-social" aria-label="Instagram" id="footerInstagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-outline-light btn-sm footer-social" aria-label="TikTok" id="footerTikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" class="btn btn-outline-light btn-sm footer-social" aria-label="Facebook" id="footerFacebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-semibold mb-2">Quick Links</h6>
+          <ul class="list-unstyled small mb-0 footer-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#shop">Shop</a></li>
+            <li><a href="index.html#featured">Featured</a></li>
+            <li><a href="index.html#wholesale">Wholesale</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="fw-semibold mb-2">Shop Categories</h6>
+          <ul class="list-unstyled small mb-0 footer-links">
+            <li><a href="index.html#official">Official Wear</a></li>
+            <li><a href="index.html#semi-casual">Semi‑Casual</a></li>
+            <li><a href="index.html#casual">Casual Wear</a></li>
+            <li><a href="index.html#shoes">Shoes</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="fw-semibold mb-2">Stay in the loop</h6>
+          <p class="small text-white-50 mb-2">Get new arrivals and offers. No spam.</p>
+          <form id="newsletter-form" class="footer-newsletter" novalidate>
+            <div class="input-group input-group-sm">
+              <input type="email" class="form-control" id="newsletterEmail" placeholder="Your email" aria-label="Email for newsletter" required>
+              <button class="btn btn-gold" type="submit" id="newsletterSubmit">Subscribe</button>
+            </div>
+            <div class="form-text text-white-50 small">You can unsubscribe anytime.</div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-light-subtle my-4">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between pb-3 small">
+        <div class="text-white-50 mb-2 mb-md-0">&copy; <span id="currentYear">2025</span> Ninety-One Apparel</div>
+        <div class="d-flex align-items-center gap-3">
+          <div class="d-flex flex-wrap gap-2 footer-payments">
+            <span class="payment-badge visa" aria-label="Visa accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/visa.svg" alt="Visa">
+            </span>
+            <span class="payment-badge mastercard" aria-label="MasterCard accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mastercard.svg" alt="Mastercard">
+            </span>
+            <span class="payment-badge mpesa" aria-label="M-Pesa accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/m-pesa.svg" alt="M-Pesa">
+            </span>
+            <span class="payment-badge paypal" aria-label="PayPal accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/paypal.svg" alt="PayPal">
+            </span>
+            <span class="payment-badge secure" aria-label="Secure checkout"><i class="bi bi-shield-lock me-1"></i>Secure</span>
+          </div>
+          <div class="d-flex gap-3 footer-legal">
+            <a href="returns.html" class="text-white-50 text-decoration-none">Returns</a>
+            <a href="shipping.html" class="text-white-50 text-decoration-none">Shipping</a>
+            <a href="privacy.html#cookies" class="text-white-50 text-decoration-none">Cookies</a>
+            <a href="privacy.html" class="text-white-50 text-decoration-none">Privacy</a>
+            <a href="terms.html" class="text-white-50 text-decoration-none">Terms</a>
+            <a href="#" id="cookieSettings" class="text-white-50 text-decoration-none">Cookie Settings</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,48 @@
+{
+  "categories": [
+    {
+      "id": "official",
+      "name": "Official Wear",
+      "description": "Suits, blazers, shirts and trousers for work and events.",
+      "products": [
+        { "id": "suit-classic", "name": "Classic Suit", "price": 12999, "image": "images/carousel/official.jpg" },
+        { "id": "shirt-oxford", "name": "Oxford Dress Shirt", "price": 2499, "image": "images/carousel/semi-casual.jpg" },
+        { "id": "trouser-formal", "name": "Formal Trousers", "price": 3299, "image": "images/carousel/official.jpg" },
+        { "id": "blazer-structured", "name": "Structured Blazer", "price": 7999, "image": "images/carousel/official.jpg" }
+      ]
+    },
+    {
+      "id": "semi-casual",
+      "name": "Semi‑Casual",
+      "description": "Chinos, casual shirts, polos, and lightweight layers.",
+      "products": [
+        { "id": "chino-classic", "name": "Chino Trousers", "price": 2999, "image": "images/carousel/semi-casual.jpg" },
+        { "id": "shirt-casual", "name": "Casual Shirt", "price": 2199, "image": "images/carousel/semi-casual.jpg" },
+        { "id": "polo-tee", "name": "Polo Tee", "price": 1499, "image": "images/carousel/semi-casual.jpg" },
+        { "id": "jacket-light", "name": "Lightweight Jacket", "price": 4499, "image": "images/carousel/semi-casual.jpg" }
+      ]
+    },
+    {
+      "id": "casual",
+      "name": "Casual Wear",
+      "description": "Tees, denim, hoodies and weekend essentials.",
+      "products": [
+        { "id": "tee-graphic", "name": "Graphic Tee", "price": 1299, "image": "images/carousel/casual.jpg" },
+        { "id": "jacket-denim", "name": "Denim Jacket", "price": 4999, "image": "images/carousel/casual.jpg" },
+        { "id": "hoodie-classic", "name": "Classic Hoodie", "price": 2799, "image": "images/carousel/casual.jpg" },
+        { "id": "jeans-slim", "name": "Slim Jeans", "price": 3499, "image": "images/carousel/casual.jpg" }
+      ]
+    },
+    {
+      "id": "shoes",
+      "name": "Shoes",
+      "description": "Leather formals, loafers, and sneakers.",
+      "products": [
+        { "id": "oxford-leather", "name": "Leather Oxfords", "price": 7499, "image": "images/carousel/shoes.jpg" },
+        { "id": "loafer-classic", "name": "Classic Loafers", "price": 5999, "image": "images/carousel/shoes.jpg" },
+        { "id": "sneaker-casual", "name": "Casual Sneakers", "price": 3999, "image": "images/carousel/shoes.jpg" },
+        { "id": "derby-comfort", "name": "Derby Shoes", "price": 6499, "image": "images/carousel/shoes.jpg" }
+      ]
+    }
+  ]
+}

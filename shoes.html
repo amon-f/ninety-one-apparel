@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoes | Ninety-One Apparel</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://code.jquery.com" crossorigin>
+  <meta name="description" content="Shop Shoes: leather formals, loafers, and sneakers at Ninety-One Apparel.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary-navy">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Ninety-One Apparel" class="brand-logo">
+      </a>
+      <span class="navbar-text text-white fw-semibold">Shoes</span>
+    </div>
+  </nav>
+
+  <header class="py-4 bg-light border-bottom">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-2">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Shoes</li>
+        </ol>
+      </nav>
+      <h1 class="fw-bold mb-1">Shoes</h1>
+      <p class="text-muted mb-0">Leather formals, loafers, and sneakers built to last.</p>
+    </div>
+  </header>
+
+  <main class="py-5" data-category="shoes">
+    <div class="container">
+      <div class="row g-4" id="categoryGrid">
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/shoes.jpg" class="card-img-top" alt="Leather Oxfords">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Leather Oxfords</h6>
+              <div class="small text-muted mb-2">Brown · Formal</div>
+              <div class="fw-semibold">KSh 7,499</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/shoes.jpg" class="card-img-top" alt="Classic Loafers">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Classic Loafers</h6>
+              <div class="small text-muted mb-2">Black · Slip-on</div>
+              <div class="fw-semibold">KSh 5,999</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/shoes.jpg" class="card-img-top" alt="Casual Sneakers">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Casual Sneakers</h6>
+              <div class="small text-muted mb-2">White · Low-top</div>
+              <div class="fw-semibold">KSh 3,999</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/shoes.jpg" class="card-img-top" alt="Derby Shoes">
+            <div class="card-body">
+              <h6 class="card-title mb-1">Derby Shoes</h6>
+              <div class="small text-muted mb-2">Tan · Comfort</div>
+              <div class="fw-semibold">KSh 6,499</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer bg-primary-navy text-white pt-5 mt-5">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between pb-3 small">
+        <div class="text-white-50">&copy; <span id="currentYear">2025</span> Ninety-One Apparel</div>
+        <div class="d-flex gap-3 footer-legal">
+          <a href="returns.html" class="text-white-50 text-decoration-none">Returns</a>
+          <a href="shipping.html" class="text-white-50 text-decoration-none">Shipping</a>
+          <a href="privacy.html#cookies" class="text-white-50 text-decoration-none">Cookies</a>
+          <a href="privacy.html" class="text-white-50 text-decoration-none">Privacy</a>
+          <a href="terms.html" class="text-white-50 text-decoration-none">Terms</a>
+          <a href="#" id="cookieSettings" class="text-white-50 text-decoration-none">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

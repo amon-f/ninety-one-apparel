@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation | Ninety-One Apparel</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://code.jquery.com" crossorigin>
+  <meta name="description" content="Thank you for your order. View your order summary and next steps.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary-navy">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Ninety-One Apparel" class="brand-logo">
+      </a>
+      <span class="navbar-text text-white fw-semibold">Order Confirmation</span>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 col-xl-8">
+          <div class="text-center mb-4">
+            <div class="display-6 fw-bold">Thank you!</div>
+            <p class="text-muted mb-0">Your order has been received.</p>
+          </div>
+
+          <div class="card shadow-sm mb-4">
+            <div class="card-body">
+              <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+                <div>
+                  <div class="fw-semibold">Order <span id="ty-order-id">—</span></div>
+                  <div class="small text-muted">Placed on <span id="ty-order-date">—</span></div>
+                </div>
+                <div class="text-end">
+                  <div class="fw-semibold">Total: <span id="ty-order-total">KSh 0</span></div>
+                  <div class="small text-muted">Payment: <span id="ty-order-payment">—</span></div>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="table align-middle">
+                  <thead>
+                    <tr>
+                      <th scope="col">Item</th>
+                      <th scope="col" class="text-center">Qty</th>
+                      <th scope="col" class="text-end">Subtotal</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ty-items"></tbody>
+                </table>
+              </div>
+              <div class="small text-muted">You’ll receive updates via the contact details provided at checkout. For questions, reach us anytime.</div>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="index.html#featured" class="btn btn-gold">Continue Shopping</a>
+            <a href="index.html#contact" class="btn btn-outline-dark">Contact Support</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer bg-primary-navy text-white pt-5 mt-5">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between pb-3 small">
+        <div class="text-white-50">&copy; <span id="currentYear">2025</span> Ninety-One Apparel</div>
+        <div class="d-flex gap-3 footer-legal">
+          <a href="returns.html" class="text-white-50 text-decoration-none">Returns</a>
+          <a href="shipping.html" class="text-white-50 text-decoration-none">Shipping</a>
+          <a href="privacy.html#cookies" class="text-white-50 text-decoration-none">Cookies</a>
+          <a href="terms.html" class="text-white-50 text-decoration-none">Terms</a>
+          <a href="#" id="cookieSettings" class="text-white-50 text-decoration-none">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        const data = JSON.parse(localStorage.getItem('lastOrder') || '{}');
+        const items = Array.isArray(data.items) ? data.items : [];
+        // Populate basics
+        document.getElementById('ty-order-id').textContent = data.orderId || 'N/A';
+        document.getElementById('ty-order-date').textContent = data.createdAt ? new Date(data.createdAt).toLocaleString() : new Date().toLocaleString();
+        document.getElementById('ty-order-total').textContent = 'KSh ' + (data.subtotal || 0);
+        document.getElementById('ty-order-payment').textContent = (data.payment || '—').toUpperCase();
+        // Items table
+        const tbody = document.getElementById('ty-items');
+        if (items.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="3" class="text-center text-muted">No items found.</td></tr>';
+          return;
+        }
+        tbody.innerHTML = items.map(it => {
+          const line = (it.price || 0) * (it.quantity || 1);
+          return `<tr>
+            <td>${(it.name || 'Item')}</td>
+            <td class="text-center">${it.quantity || 1}</td>
+            <td class="text-end">KSh ${line}</td>
+          </tr>`;
+        }).join('');
+      } catch (e) {
+        console.warn('Unable to render order summary', e);
+      }
+    });
+  </script>
+</body>
+</html>

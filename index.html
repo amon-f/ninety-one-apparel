@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ninety-One Apparel | Home</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <!-- Preconnects for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://code.jquery.com" crossorigin>
+  <!-- Open Graph / Twitter SEO -->
+  <meta property="og:title" content="Ninety-One Apparel — Stylish. Affordable. Reliable.">
+  <meta property="og:description" content="Menswear for work, weekends, and everything between. Suits, shirts, casual wear and shoes — fair prices and fast local delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/carousel/official.jpg">
+  <meta property="og:url" content="https://example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ninety-One Apparel — Stylish. Affordable. Reliable.">
+  <meta name="twitter:description" content="Menswear for work, weekends, and everything between. Fair prices and fast delivery in Kenya.">
+  <meta name="description" content="Shop menswear in Kenya: suits, semi-casual, casual wear, and shoes. Quality fits, fair prices, and fast delivery.">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" crossorigin="anonymous">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Preload first hero image for performance -->
+  <link rel="preload" as="image" href="images/carousel/official.jpg">
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <!-- Promo ribbon -->
+  <div class="promo-ribbon text-center text-white small">
+    <span class="me-2"><i class="bi bi-lightning-charge"></i></span>
+    <strong>20% off</strong> this week – use code <strong>NINETY20</strong>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="Ninety-One Apparel" class="brand-logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#wholesale">Wholesale</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#referral">Referral</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="#search" aria-label="Search" data-nav-search><i class="bi bi-search"></i></a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="nav-link position-relative" href="#cart" id="nav-cart" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart">
+              <i class="bi bi-cart3 fs-4"></i>
+              <span class="cart-count-badge" id="cart-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Carousel) -->
+  <header id="main" class="hero-section position-relative text-white">
+    <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel" data-bs-interval="5000" role="region" aria-label="Featured categories" aria-live="polite">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/carousel/official.jpg" class="d-block w-100" alt="Official Wear">
+          <a class="slide-label" href="#official" data-analytics="slide-label" data-category="official">Official Wear</a>
+        </div>
+        <div class="carousel-item">
+          <img src="images/carousel/semi-casual.jpg" class="d-block w-100" alt="Semi-Casual Wear" loading="lazy">
+          <a class="slide-label" href="#semi-casual" data-analytics="slide-label" data-category="semi-casual">Semi-Casual</a>
+        </div>
+        <div class="carousel-item">
+          <img src="images/carousel/casual.jpg" class="d-block w-100" alt="Casual Wear" loading="lazy">
+          <a class="slide-label" href="#casual" data-analytics="slide-label" data-category="casual">Casual Wear</a>
+        </div>
+        <div class="carousel-item">
+          <img src="images/carousel/shoes.jpg" class="d-block w-100" alt="Shoes Collection" loading="lazy">
+          <a class="slide-label" href="#shoes" data-analytics="slide-label" data-category="shoes">Shoes</a>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- Carousel progress bar -->
+    <div class="carousel-progress" aria-hidden="true">
+      <div class="carousel-progress-bar"></div>
+    </div>
+
+    <!-- Overlay content -->
+    <div class="hero-overlay d-flex align-items-center text-center" id="heroOverlay">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Style for Every Man. From Office to Weekend.</h1>
+      <p class="lead">Official • Semi-Casual • Casual • Shoes</p>
+      <div class="mt-4 d-flex flex-wrap justify-content-center gap-2">
+          <a href="#shop" class="btn btn-lg btn-gold" id="heroPrimaryCta" data-analytics="hero-cta-primary">Shop New Arrivals</a>
+          <a href="#shop" class="btn btn-lg btn-outline-light" id="heroSecondaryCta" data-analytics="hero-cta-secondary">Browse Categories</a>
+        </div>
+        <div class="value-props d-flex justify-content-center flex-wrap gap-4 mt-4">
+          <div class="d-flex align-items-center gap-2 small"><i class="bi bi-arrow-repeat"></i> Free Returns</div>
+          <div class="d-flex align-items-center gap-2 small"><i class="bi bi-truck"></i> Fast Shipping</div>
+          <div class="d-flex align-items-center gap-2 small"><i class="bi bi-shield-lock"></i> Secure Checkout</div>
+        </div>
+        <form class="hero-search d-none d-md-flex mt-4 mx-auto" role="search" aria-label="Search products">
+          <input type="search" class="form-control form-control-lg" placeholder="Search products..." aria-label="Search products" id="search">
+          <button class="btn btn-gold ms-2" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+        <div class="hero-ctas mt-4 d-flex flex-wrap justify-content-center gap-2">
+          <a href="#shop" class="btn btn-sm btn-light text-dark" data-category="official">Official Wear</a>
+          <a href="#shop" class="btn btn-sm btn-light text-dark" data-category="semi-casual">Semi-Casual</a>
+          <a href="#shop" class="btn btn-sm btn-light text-dark" data-category="casual">Casual Wear</a>
+          <a href="#shop" class="btn btn-sm btn-light text-dark" data-category="shoes">Shoes</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Highlight Banners -->
+  <section class="py-5 text-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card h-100 shadow border-accent-gold">
+            <div class="card-body">
+              <h5 class="card-title">New Arrivals</h5>
+              <p class="card-text">Discover the latest drops designed for the modern Kenyan man.</p>
+              <a href="#shop" class="btn btn-primary">Shop Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow border-accent-gold">
+            <div class="card-body">
+              <h5 class="card-title">Wholesale Deals</h5>
+              <p class="card-text">Exclusive offers for retailers, distributors, and bulk buyers.</p>
+              <a href="#wholesale" class="btn btn-primary">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow border-accent-gold">
+            <div class="card-body">
+              <h5 class="card-title">Seasonal Offers</h5>
+              <p class="card-text">Flash sales and festive collections at unbeatable prices.</p>
+              <a href="#shop" class="btn btn-primary">Shop Offers</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Structured Data: Product schema for featured items -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Product",
+          "name": "Classic Suit",
+          "image": "images/carousel/official.jpg",
+          "brand": { "@type": "Brand", "name": "Ninety-One Apparel" },
+          "offers": {"@type": "Offer", "priceCurrency": "KES", "price": "12999", "availability": "https://schema.org/InStock"}
+        },
+        {
+          "@type": "Product",
+          "name": "Oxford Shirt",
+          "image": "images/carousel/semi-casual.jpg",
+          "brand": { "@type": "Brand", "name": "Ninety-One Apparel" },
+          "offers": {"@type": "Offer", "priceCurrency": "KES", "price": "2499", "availability": "https://schema.org/InStock"}
+        },
+        {
+          "@type": "Product",
+          "name": "Denim Jacket",
+          "image": "images/carousel/casual.jpg",
+          "brand": { "@type": "Brand", "name": "Ninety-One Apparel" },
+          "offers": {"@type": "Offer", "priceCurrency": "KES", "price": "4999", "availability": "https://schema.org/InStock"}
+        },
+        {
+          "@type": "Product",
+          "name": "Leather Shoes",
+          "image": "images/carousel/shoes.jpg",
+          "brand": { "@type": "Brand", "name": "Ninety-One Apparel" },
+          "offers": {"@type": "Offer", "priceCurrency": "KES", "price": "7499", "availability": "https://schema.org/InStock"}
+        }
+      ]
+    }
+    </script>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="py-5 bg-light" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="pe-lg-4">
+            <h2 class="fw-bold mb-2" id="aboutTitle">Kenya’s menswear brand for work, weekend, and everything between.</h2>
+            <p class="text-muted mb-3">Quality fits, fair prices, and fast local delivery. From Kamukunji & Eastleigh to your doorstep.</p>
+
+            <div class="about-values d-grid gap-2 mb-3">
+              <div class="about-value d-flex align-items-start gap-2" data-about-value="quality">
+                <i class="bi bi-patch-check-fill text-gold" aria-hidden="true"></i>
+                <div>
+                  <div class="fw-semibold">Quality you can feel</div>
+                  <div class="small text-muted">Curated fabrics and durable construction across categories.</div>
+                </div>
+              </div>
+              <div class="about-value d-flex align-items-start gap-2" data-about-value="sizing">
+                <i class="bi bi-rulers text-gold" aria-hidden="true"></i>
+                <div>
+                  <div class="fw-semibold">Easy sizing</div>
+                  <div class="small text-muted">Consistent cuts so your size fits the same—shirts to shoes.</div>
+                </div>
+              </div>
+              <div class="about-value d-flex align-items-start gap-2" data-about-value="pricing">
+                <i class="bi bi-cash-coin text-gold" aria-hidden="true"></i>
+                <div>
+                  <div class="fw-semibold">Fair prices</div>
+                  <div class="small text-muted">Wholesale roots, retail‑friendly pricing.</div>
+                </div>
+              </div>
+              <div class="about-value d-flex align-items-start gap-2" data-about-value="delivery">
+                <i class="bi bi-truck text-gold" aria-hidden="true"></i>
+                <div>
+                  <div class="fw-semibold">Fast dispatch</div>
+                  <div class="small text-muted">Nairobi same/next‑day; upcountry 24–72h.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-stats d-flex flex-wrap gap-3 mb-3">
+              <div class="about-stat"><strong>10k+</strong><span>orders</span></div>
+              <div class="about-stat"><strong>120+</strong><span>reviews · 4.8/5</span></div>
+              <div class="about-stat"><strong>25+</strong><span>wholesale partners</span></div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2 mt-2">
+              <a href="#featured" class="btn btn-gold" id="aboutShopCta">Shop New Arrivals</a>
+              <a href="#wholesale" class="btn btn-outline-dark" id="aboutWholesaleCta">See Wholesale Deals</a>
+              <a href="#contact" class="btn btn-outline-dark" id="aboutContactCta">Talk to Us</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Kamukunji,+Nairobi+and+Eastleigh,+Nairobi" target="_blank" rel="noopener" class="btn btn-outline-dark" id="aboutDirectionsCta"><i class="bi bi-geo-alt me-1"></i> Get Directions</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="about-visual card shadow-sm border-0 overflow-hidden">
+            <img src="images/carousel/semi-casual.jpg" class="w-100" alt="Ninety-One Apparel menswear" loading="lazy" style="object-fit:cover;height:100%;max-height:380px;">
+          </div>
+          <div class="about-promise d-grid gap-3 mt-3">
+            <div class="d-flex align-items-start gap-2">
+              <i class="bi bi-arrow-repeat text-gold" aria-hidden="true"></i>
+              <div>
+                <div class="fw-semibold">Easy returns</div>
+                <div class="small text-muted">Hassle‑free exchanges on eligible items.</div>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-2">
+              <i class="bi bi-shield-lock text-gold" aria-hidden="true"></i>
+              <div>
+                <div class="fw-semibold">Secure checkout</div>
+                <div class="small text-muted">Protected payments and data security.</div>
+              </div>
+            </div>
+            <div class="d-flex align-items-start gap-2">
+              <i class="bi bi-geo-alt text-gold" aria-hidden="true"></i>
+              <div>
+                <div class="fw-semibold">Visit us</div>
+                <div class="small text-muted">Kamukunji & Eastleigh, Nairobi.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Our Collections</h2>
+      <div class="row">
+        <div class="col-md-3">
+          <a href="official.html" class="text-decoration-none">
+            <div class="card p-3 shadow h-100" id="official"><h5 class="mb-0">Official Wear</h5></div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="semi-casual.html" class="text-decoration-none">
+            <div class="card p-3 shadow h-100" id="semi-casual"><h5 class="mb-0">Semi-Casual</h5></div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="casual.html" class="text-decoration-none">
+            <div class="card p-3 shadow h-100" id="casual"><h5 class="mb-0">Casual Wear</h5></div>
+          </a>
+        </div>
+        <div class="col-md-3">
+          <a href="shoes.html" class="text-decoration-none">
+            <div class="card p-3 shadow h-100" id="shoes"><h5 class="mb-0">Shoes</h5></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section id="featured" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-center">Featured Products</h2>
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/official.jpg" class="card-img-top" alt="Classic Suit">
+            <div class="card-body text-center">
+              <h6 class="card-title">Classic Suit</h6>
+              <p class="mb-2">KSh 12,999</p>
+              <button class="btn btn-gold add-to-cart" data-product="Classic Suit" data-price="12999" data-image="images/carousel/official.jpg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/semi-casual.jpg" class="card-img-top" alt="Oxford Shirt">
+            <div class="card-body text-center">
+              <h6 class="card-title">Oxford Shirt</h6>
+              <p class="mb-2">KSh 2,499</p>
+              <button class="btn btn-gold add-to-cart" data-product="Oxford Shirt" data-price="2499" data-image="images/carousel/semi-casual.jpg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/casual.jpg" class="card-img-top" alt="Denim Jacket">
+            <div class="card-body text-center">
+              <h6 class="card-title">Denim Jacket</h6>
+              <p class="mb-2">KSh 4,999</p>
+              <button class="btn btn-gold add-to-cart" data-product="Denim Jacket" data-price="4999" data-image="images/carousel/casual.jpg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="card h-100 shadow-sm">
+            <img src="images/carousel/shoes.jpg" class="card-img-top" alt="Leather Shoes">
+            <div class="card-body text-center">
+              <h6 class="card-title">Leather Shoes</h6>
+              <p class="mb-2">KSh 7,499</p>
+              <button class="btn btn-gold add-to-cart" data-product="Leather Shoes" data-price="7499" data-image="images/carousel/shoes.jpg">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wholesale Section -->
+  <section id="wholesale" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3">Wholesale Deals</h2>
+      <p>Get exclusive discounts on bulk orders with fast dispatch to Nairobi, Mombasa, Kisumu & other major towns. Download our latest catalog and start saving today.</p>
+      <a href="catalog.pdf" class="btn btn-gold">Download Catalog</a>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-5" aria-labelledby="testimonialsTitle">
+    <div class="container">
+      <div class="text-center mb-3">
+        <h2 class="fw-bold mb-1" id="testimonialsTitle">What Our Customers Say</h2>
+        <div class="small text-muted">Rated 4.8/5 from 120+ reviews</div>
+      </div>
+
+      <ul class="nav nav-pills justify-content-center mb-4" id="testimonialTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-consumers" data-bs-toggle="tab" data-bs-target="#pane-consumers" type="button" role="tab" aria-controls="pane-consumers" aria-selected="true">Retail Customers</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-wholesale" data-bs-toggle="tab" data-bs-target="#pane-wholesale" type="button" role="tab" aria-controls="pane-wholesale" aria-selected="false">Wholesale Partners</button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="testimonialTabsContent">
+        <!-- Retail Customers -->
+        <div class="tab-pane fade show active" id="pane-consumers" role="tabpanel" aria-labelledby="tab-consumers">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 shadow-sm testimonial-card" aria-label="Customer review from Brian, 24, Nairobi">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <div class="testimonial-avatar me-2" aria-hidden="true">
+                      <img src="images/avatars/brian.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="small text-muted">Brian · 24 · Nairobi</div>
+                  </div>
+                  <div class="testimonial-stars mb-2" aria-hidden="true">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    <span class="visually-hidden">Rated 5 out of 5</span>
+                  </div>
+                  <h6 class="fw-semibold mb-2">Graduation ready in one stop</h6>
+                  <p class="mb-0 testimonial-quote">I got a full official outfit for my graduation—perfect fit and affordable.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 shadow-sm testimonial-card" aria-label="Customer review from James, 29, Westlands">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <div class="testimonial-avatar me-2" aria-hidden="true">
+                      <img src="images/avatars/james.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="small text-muted">James · 29 · Westlands</div>
+                  </div>
+                  <div class="testimonial-stars mb-2" aria-hidden="true">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    <span class="visually-hidden">Rated 4.5 out of 5</span>
+                  </div>
+                  <h6 class="fw-semibold mb-2">Easy online + great fit</h6>
+                  <p class="mb-0 testimonial-quote">My go‑to for casual wear. Ordering online is smooth and sizes run true.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 shadow-sm testimonial-card" aria-label="Customer review from Kelvin, 32, Mombasa">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <div class="testimonial-avatar me-2" aria-hidden="true">
+                      <img src="images/avatars/kelvin.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="small text-muted">Kelvin · 32 · Mombasa</div>
+                  </div>
+                  <div class="testimonial-stars mb-2" aria-hidden="true">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    <span class="visually-hidden">Rated 5 out of 5</span>
+                  </div>
+                  <h6 class="fw-semibold mb-2">Quality that lasts</h6>
+                  <p class="mb-0 testimonial-quote">Bought leather shoes last year—still my favorite pair.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wholesale Partners -->
+        <div class="tab-pane fade" id="pane-wholesale" role="tabpanel" aria-labelledby="tab-wholesale">
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 shadow-sm testimonial-card" aria-label="Wholesale review from Peter, 38, Nakuru">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <div class="testimonial-avatar me-2" aria-hidden="true">
+                      <img src="images/avatars/peter.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="small text-muted">Peter · 38 · Nakuru Retailer</div>
+                  </div>
+                  <div class="testimonial-stars mb-2" aria-hidden="true">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    <span class="visually-hidden">Rated 5 out of 5</span>
+                  </div>
+                  <h6 class="fw-semibold mb-2">Reliable wholesale partner</h6>
+                  <p class="mb-0 testimonial-quote">They’re my go‑to for shirts and shoes. Pricing and dispatch are consistently good.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 shadow-sm testimonial-card" aria-label="Wholesale review from Amina, 41, Kisumu">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <div class="testimonial-avatar me-2" aria-hidden="true">
+                      <img src="images/avatars/amina.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="small text-muted">Amina · 41 · Kisumu Distributor</div>
+                  </div>
+                  <div class="testimonial-stars mb-2" aria-hidden="true">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    <span class="visually-hidden">Rated 4.5 out of 5</span>
+                  </div>
+                  <h6 class="fw-semibold mb-2">Fast turnaround</h6>
+                  <p class="mb-0 testimonial-quote">Orders arrive quickly and sizes are consistent—easy to resell.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="card h-100 shadow-sm testimonial-card" aria-label="Wholesale review from David, 36, Thika">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex align-items-center mb-2">
+                    <div class="testimonial-avatar me-2" aria-hidden="true">
+                      <img src="images/avatars/david.jpg" alt="" loading="lazy">
+                    </div>
+                    <div class="small text-muted">David · 36 · Thika Boutique</div>
+                  </div>
+                  <div class="testimonial-stars mb-2" aria-hidden="true">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    <span class="visually-hidden">Rated 5 out of 5</span>
+                  </div>
+                  <h6 class="fw-semibold mb-2">Great margins</h6>
+                  <p class="mb-0 testimonial-quote">Solid quality with prices that leave room for profit.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4 d-flex flex-wrap justify-content-center gap-2">
+        <a href="#featured" class="btn btn-gold" id="testimonialsShopBestsellers">Shop Bestsellers</a>
+        <a href="#wholesale" class="btn btn-outline-dark" id="testimonialsWholesaleCta">See Wholesale Offers</a>
+      </div>
+
+      <!-- Structured Data: Aggregate rating + sample reviews -->
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Ninety-One Apparel",
+        "url": "https://example.com/",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "120"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Brian" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+            "reviewBody": "Full official outfit for graduation – perfect fit and affordable.",
+            "name": "Graduation ready in one stop"
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Peter" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
+            "reviewBody": "Trusted wholesale partner for shirts and shoes. Consistent dispatch.",
+            "name": "Reliable wholesale partner"
+          }
+        ]
+      }
+      </script>
+    </div>
+  </section>
+
+  <!-- Referral Section -->
+  <section id="referral" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold mb-1">Bring a Friend. Get Rewarded.</h2>
+        <p class="text-muted">Give 10% off. Get 10% back when they order.</p>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-7">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="fw-semibold mb-2">Your Referral Link</h5>
+              <div class="input-group mb-3">
+                <input type="text" class="form-control" id="referralLink" readonly aria-label="Referral link">
+                <button class="btn btn-outline-dark" id="referralCopy"><i class="bi bi-clipboard me-1"></i> Copy</button>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="#" class="btn btn-success" id="referralWhatsApp"><i class="bi bi-whatsapp me-1"></i> Share via WhatsApp</a>
+                <a href="#" class="btn btn-outline-dark" id="referralShareGeneric"><i class="bi bi-share me-1"></i> Share</a>
+              </div>
+              <div class="small text-muted mt-3">How it works: Share your link → friend shops → you both get rewards.</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h6 class="fw-semibold mb-3">Your Progress</h6>
+              <div class="d-flex justify-content-between mb-2">
+                <span>Invites sent</span><strong id="referralInvites">0</strong>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span>Clicks</span><strong id="referralClicks">0</strong>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span>Rewards earned</span><strong id="referralRewards">KSh 0</strong>
+              </div>
+              <div class="small text-muted mt-3">Track shown on this device only. Terms apply.</div>
+              <button class="btn btn-link p-0 mt-2 small" data-bs-toggle="collapse" data-bs-target="#referralTerms" aria-expanded="false">View terms</button>
+              <div class="collapse mt-2" id="referralTerms">
+                <ul class="small text-muted mb-0 ps-3">
+                  <li>New customers only.</li>
+                  <li>Reward applies after successful order.</li>
+                  <li>One reward per new customer.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Get in Touch</h2>
+        <p class="text-muted mb-0">We usually respond within 2 hours (Mon–Sat, 9:00–18:00 EAT).</p>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <!-- Left: Actions & Info -->
+        <div class="col-lg-5">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-grid gap-2 mb-3">
+                <a href="https://wa.me/254700000000?text=Hi%20Ninety-One%20Apparel" target="_blank" rel="noopener" class="btn btn-success" id="cta-whatsapp"><i class="bi bi-whatsapp me-1"></i> WhatsApp Us</a>
+                <a href="tel:+254700000000" class="btn btn-outline-dark" id="cta-call"><i class="bi bi-telephone me-1"></i> Call Us</a>
+                <a href="mailto:info@ninetyoneapparel.co.ke" class="btn btn-outline-dark" id="cta-email"><i class="bi bi-envelope me-1"></i> Email Us</a>
+              </div>
+              <div class="small text-muted mb-2">Quick topics</div>
+              <div class="d-flex flex-wrap gap-2 mb-3" id="contact-topics">
+                <button class="btn btn-sm btn-outline-secondary contact-chip" data-topic="Wholesale inquiry">Wholesale</button>
+                <button class="btn btn-sm btn-outline-secondary contact-chip" data-topic="Order status">Order status</button>
+                <button class="btn btn-sm btn-outline-secondary contact-chip" data-topic="Returns & exchanges">Returns</button>
+                <button class="btn btn-sm btn-outline-secondary contact-chip" data-topic="Sizing help">Sizing</button>
+              </div>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-1"><i class="bi bi-geo-alt me-1 text-gold"></i> Kamukunji & Eastleigh, Nairobi</li>
+                <li class="mb-1"><i class="bi bi-clock me-1 text-gold"></i> Mon–Sat: 9:00–18:00</li>
+                <li class="mb-1"><i class="bi bi-envelope me-1 text-gold"></i> info@ninetyoneapparel.co.ke</li>
+                <li class="mb-3"><i class="bi bi-telephone me-1 text-gold"></i> +254 700 000 000</li>
+              </ul>
+              <div class="d-flex gap-2">
+                <a href="#" class="btn btn-outline-dark btn-sm">Instagram</a>
+                <a href="#" class="btn btn-outline-dark btn-sm">TikTok</a>
+                <a href="#" class="btn btn-outline-dark btn-sm">Facebook</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Right: Form -->
+        <div class="col-lg-7">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="fw-semibold mb-3">Send us a message</h5>
+              <div id="contact-status" class="visually-hidden" aria-live="polite"></div>
+              <form id="contact-form" novalidate>
+                <!-- Honeypot -->
+                <input type="text" name="company" autocomplete="off" class="d-none" tabindex="-1" aria-hidden="true">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Name <span class="text-danger">*</span></label>
+                    <input type="text" class="form-control" name="name" id="contactName" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email <span class="text-danger">*</span></label>
+                    <input type="email" class="form-control" name="email" id="contactEmail" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" class="form-control" name="phone" id="contactPhone" placeholder="+254...">
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Message <span class="text-danger">*</span></label>
+                    <textarea class="form-control" rows="4" name="message" id="contactMessage" minlength="20" required></textarea>
+                    <div class="form-text">Please include as many details as possible (min 20 characters).</div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="contactWhatsAppPref">
+                      <label class="form-check-label" for="contactWhatsAppPref">Prefer to be contacted via WhatsApp</label>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex align-items-center gap-3 mt-3">
+                  <button type="submit" class="btn btn-gold" id="contactSubmit">
+                    <span class="spinner-border spinner-border-sm me-2 d-none" id="contactSpinner" role="status" aria-hidden="true"></span>
+                    Send Message
+                  </button>
+                  <small class="text-muted">By sending, you agree to our <a href="#" class="text-decoration-underline">Privacy Policy</a>.</small>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer bg-primary-navy text-white pt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="d-flex align-items-center mb-2">
+            <img src="images/logo.png" alt="Ninety-One Apparel" class="brand-logo me-2" style="height:36px;">
+            <span class="fw-semibold">Ninety-One Apparel</span>
+          </div>
+          <p class="text-white-50 small mb-3">Stylish. Affordable. Reliable. Quality menswear for work, weekends, and everything in between.</p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-outline-light btn-sm footer-social" aria-label="Instagram" id="footerInstagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-outline-light btn-sm footer-social" aria-label="TikTok" id="footerTikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" class="btn btn-outline-light btn-sm footer-social" aria-label="Facebook" id="footerFacebook"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="fw-semibold mb-2">Quick Links</h6>
+          <ul class="list-unstyled small mb-0 footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#wholesale">Wholesale</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h6 class="fw-semibold mb-2">Shop Categories</h6>
+          <ul class="list-unstyled small mb-0 footer-links">
+            <li><a href="#official">Official Wear</a></li>
+            <li><a href="#semi-casual">Semi‑Casual</a></li>
+            <li><a href="#casual">Casual Wear</a></li>
+            <li><a href="#shoes">Shoes</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="fw-semibold mb-2">Stay in the loop</h6>
+          <p class="small text-white-50 mb-2">Get new arrivals and offers. No spam.</p>
+          <form id="newsletter-form" class="footer-newsletter" novalidate>
+            <div class="input-group input-group-sm">
+              <input type="email" class="form-control" id="newsletterEmail" placeholder="Your email" aria-label="Email for newsletter" required>
+              <button class="btn btn-gold" type="submit" id="newsletterSubmit">Subscribe</button>
+            </div>
+            <div class="form-text text-white-50 small">You can unsubscribe anytime.</div>
+          </form>
+        </div>
+      </div>
+      <hr class="border-light-subtle my-4">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between pb-3 small">
+        <div class="text-white-50 mb-2 mb-md-0">&copy; <span id="currentYear">2025</span> Ninety-One Apparel</div>
+        <div class="d-flex align-items-center gap-3">
+          <div class="d-flex flex-wrap gap-2 footer-payments">
+            <span class="payment-badge visa" aria-label="Visa accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/visa.svg" alt="Visa">
+            </span>
+            <span class="payment-badge mastercard" aria-label="MasterCard accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mastercard.svg" alt="Mastercard">
+            </span>
+            <span class="payment-badge mpesa" aria-label="M-Pesa accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/m-pesa.svg" alt="M-Pesa">
+            </span>
+            <span class="payment-badge paypal" aria-label="PayPal accepted">
+              <img class="badge-logo" src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/paypal.svg" alt="PayPal">
+            </span>
+            <span class="payment-badge secure" aria-label="Secure checkout"><i class="bi bi-shield-lock me-1"></i>Secure</span>
+          </div>
+          <div class="d-flex gap-3 footer-legal">
+            <a href="returns.html" class="text-white-50 text-decoration-none">Returns</a>
+            <a href="shipping.html" class="text-white-50 text-decoration-none">Shipping</a>
+            <a href="privacy.html" class="text-white-50 text-decoration-none">Privacy</a>
+            <a href="terms.html" class="text-white-50 text-decoration-none">Terms</a>
+            <a href="#" id="cookieSettings" class="text-white-50 text-decoration-none">Cookie Settings</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offcanvas Mini Cart -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="miniCart" aria-labelledby="miniCartLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="miniCartLabel">Your Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <ul class="list-group list-group-flush flex-grow-1" id="cart-items">
+        <!-- Items injected via JS -->
+      </ul>
+      <div class="mt-3">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <strong>Subtotal</strong>
+          <strong id="cart-subtotal" aria-live="polite" aria-atomic="true">KSh 0</strong>
+        </div>
+        <a class="btn btn-gold w-100" id="checkout-btn" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCheckout">Checkout</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offcanvas Checkout (Fast Checkout Drawer) -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCheckout" aria-labelledby="offcanvasCheckoutLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasCheckoutLabel">Checkout</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <form id="offcanvas-checkout-form" novalidate>
+        <div class="mb-3">
+          <label for="ocName" class="form-label">Full name</label>
+          <input type="text" class="form-control" id="ocName" placeholder="Your name" required>
+        </div>
+        <div class="row g-2">
+          <div class="col-6">
+            <label for="ocPhone" class="form-label">Phone</label>
+            <input type="tel" class="form-control" id="ocPhone" placeholder="07xx xxx xxx" required>
+          </div>
+          <div class="col-6">
+            <label for="ocEmail" class="form-label">Email (optional)</label>
+            <input type="email" class="form-control" id="ocEmail" placeholder="you@example.com">
+          </div>
+        </div>
+        <div class="mt-3">
+          <label for="ocAddress" class="form-label">Delivery address</label>
+          <input type="text" class="form-control" id="ocAddress" placeholder="Street, estate, house number" required>
+        </div>
+        <div class="row g-2 mt-1">
+          <div class="col-6">
+            <label for="ocCity" class="form-label">City/Town</label>
+            <input type="text" class="form-control" id="ocCity" placeholder="Nairobi" required>
+          </div>
+          <div class="col-6">
+            <label for="ocNotes" class="form-label">Notes (optional)</label>
+            <input type="text" class="form-control" id="ocNotes" placeholder="Rider instructions, landmark">
+          </div>
+        </div>
+
+        <div class="mt-3">
+          <div class="fw-semibold mb-1">Payment</div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="ocPayment" id="ocMpesa" value="mpesa" checked>
+            <label class="form-check-label" for="ocMpesa">M-Pesa (recommended)</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="ocPayment" id="ocCod" value="cod">
+            <label class="form-check-label" for="ocCod">Cash on Delivery (Nairobi only)</label>
+          </div>
+        </div>
+
+        <div class="mt-3 p-2 border rounded">
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="small text-muted">Items</div>
+            <div class="fw-semibold" id="oc-items">0</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+            <div class="small text-muted">Subtotal</div>
+            <div class="fw-semibold" id="oc-subtotal">KSh 0</div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-gold w-100 mt-3" id="oc-place-order">Place Order</button>
+        <div class="mt-2 small text-muted">
+          By placing your order, you agree to our
+          <a href="terms.html" class="text-decoration-underline">Terms</a> and acknowledge our
+          <a href="privacy.html" class="text-decoration-underline">Privacy Policy</a>.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bootstrap Bundle (for offcanvas/modal functionality) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
